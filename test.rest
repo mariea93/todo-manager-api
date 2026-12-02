@@ -1,0 +1,42 @@
+###Get all tasks
+GET http://localhost:3000/tasks
+
+
+###Get one task 
+GET http://localhost:3000/tasks/1 
+
+###Create a task
+POST http://localhost:3000/tasks 
+Content-Type: application/json  
+
+{
+    "title": "New task"  
+}
+
+###Get all tasks 
+GET http://localhost:3000/tasks
+
+###Get one task
+GET http://localhost:3000/tasks1796222267636 
+
+### Update a task
+PUT http://localhost:3000/tasks/1796222267636
+Content-Type: application/json
+ 
+{
+    "title": "Express and JS",
+    "completed": true
+}
+
+
+### Update task partially
+PATCH http://localhost:3000/tasks/1796222267636
+Content-Type: application/json
+
+{
+    "completed": true
+}
+
+
+### Delete a task
+DELETE http://localhost:3000/tasks/1796222267636
